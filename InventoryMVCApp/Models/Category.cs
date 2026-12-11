@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace InventoryMvcApp.Models
+namespace InventoryMVCApp.Models
 {
     public class Category
     {
