@@ -1,0 +1,23 @@
+@model InventoryMVCApp.Models.Borrower
+
+<div class="card shadow-sm col-md-6 mx-auto">
+    <div class="card-header bg-primary text-white">
+        <h5 class="mb-0">Register New Borrower</h5>
+    </div>
+    <div class="card-body">
+        <form asp-action="Create">
+            <div class="mb-3">
+                <label asp-for="FullName" class="form-label"></label>
+                <input asp-for="FullName" class="form-control" placeholder="e.g., Juan Dela Cruz" />
+                <span asp-validation-for="FullName" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="IdNumber" class="form-label"></label>
+                <input asp-for="IdNumber" class="form-control" placeholder="e.g., 2024-00123" />
+                <span asp-validation-for="IdNumber" class="text-danger"></span>
+            </div>
+            <button type="submit" class="btn btn-primary">Save Borrower</button>
+            <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+        </form>
+    </div>
+</div>
